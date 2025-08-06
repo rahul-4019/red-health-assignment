@@ -1,0 +1,11 @@
+Test Case 1: Normal Case
+Input: A1: High scores, A2: Moderate scores
+Expected: A1 gets more
+
+Test Case 2: All-Same Case
+Input: All agents with same values
+Expected: Equal distribution
+
+Test Case 3: Rounding Edge Case
+Input: siteKitty = 100, 3 agents with similar scores
+Expected: Allocation should sum to 100 exactly, no loss due to rounding

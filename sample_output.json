@@ -1,0 +1,18 @@
+{
+  "allocations": [
+    {
+      "id": "A1",
+      "assignedDiscount": 6000,
+      "justification": "Consistently high performance and long-term contribution"
+    },
+    {
+      "id": "A2",
+      "assignedDiscount": 4000,
+      "justification": "Moderate performance with potential for growth"
+    }
+  ],
+  "summary": {
+    "totalAllocated": 10000,
+    "remainingKitty": 0
+  }
+}
